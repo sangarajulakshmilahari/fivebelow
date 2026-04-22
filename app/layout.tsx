@@ -21,6 +21,7 @@ export default function RootLayout({
     <html lang="en">
       <body className={inter.variable}>
        <ThemeProvider>        {/* ADD THIS */}
+        
           {children}
         </ThemeProvider>       {/* ADD THIS */}
       </body>

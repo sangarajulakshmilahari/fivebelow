@@ -27,7 +27,7 @@ const apps: AppItem[] = [
   //   description: "Talent Management System",
   //   icon: "/icons/aatma_icon.svg",
   //   hoverDescription: "Adroitent Advanced Talent Management System",
-  //   bg: "linear-gradient(135deg, #6cc2ff, #3a88ff)",
+  //   bg: "linear-gradient(135deg, #3a88ff, #2875ff)",
   //   url: "http://202.153.39.93:8092/",
   // },
   {
@@ -35,7 +35,7 @@ const apps: AppItem[] = [
     description: "Help Desk",
     hoverDescription: "Adroitent Helpdesk Application Request",
     icon: "/icons/help_desk_icon.svg",
-    bg: "linear-gradient(135deg, #6cc2ff, #3a88ff)",
+    bg: "linear-gradient(135deg, #3a88ff, #2875ff)",
     url: "http://202.153.39.93:8085/ticket/",
   },
   {
@@ -43,7 +43,7 @@ const apps: AppItem[] = [
     description: "Invoicing System",
     hoverDescription: "Adroitent Advanced Revenue Navigation System",
     icon: "/icons/droit_icon.svg",
-    bg: "linear-gradient(135deg, #6cc2ff, #3a88ff)",
+    bg: "linear-gradient(135deg, #3a88ff, #2875ff)",
     url: "http://aarna.adroitent.ai/Home/Index",
   },
   {
@@ -51,7 +51,7 @@ const apps: AppItem[] = [
     description: "AI Software Engineering",
     hoverDescription: "Agentic AI Software Engineering Platform",
     icon: "/icons/devalley_icon.svg",
-    bg: "linear-gradient(135deg, #6cc2ff, #3a88ff)",
+    bg: "linear-gradient(135deg, #3a88ff, #2875ff)",
     url: "http://202.153.39.93:7067/",
   },
   {
@@ -59,7 +59,7 @@ const apps: AppItem[] = [
     description: "Leave & Attendance",
     hoverDescription: "Adroitent Absence Request and Attendance Management",
     icon: "/icons/aaram_icon.svg",
-    bg: "linear-gradient(135deg, #6cc2ff, #3a88ff)",
+    bg: "linear-gradient(135deg, #3a88ff, #2875ff)",
     url: "http://aaram.adroitent.ai",
   },
   // {
@@ -68,7 +68,7 @@ const apps: AppItem[] = [
   //   hoverDescription:
   //     "Adroitent Customer Acquisition and Relationship Management",
   //   icon: "/icons/knowledge_portal_icon.svg",
-  //   bg: "linear-gradient(135deg, #6cc2ff, #3a88ff)",
+  //   bg: "linear-gradient(135deg, #3a88ff, #2875ff)",
   //   url: "http://acarsh.adroitent.ai/webpage",
   // },
   {
@@ -76,7 +76,7 @@ const apps: AppItem[] = [
     description: "AI Engineering Platform",
     hoverDescription: "Deploying Robust AI for Optimization and Transformation",
     icon: "/icons/code_gen_icon.svg",
-    bg: "linear-gradient(135deg, #6cc2ff, #3a88ff)",
+    bg: "linear-gradient(135deg, #3a88ff, #2875ff)",
     url: "http://droit.adroitent.ai:7081/login",
   },
   {
@@ -84,7 +84,7 @@ const apps: AppItem[] = [
     description: "Talent Referral Portal",
     hoverDescription: "Adroitent Associate Portal for Talent Referral",
     icon: "/icons/code_gen_icon.svg",
-    bg: "linear-gradient(135deg, #6cc2ff, #3a88ff)",
+    bg: "linear-gradient(135deg, #3a88ff, #2875ff)",
     url: "http://referrals.adroitent.ai:8092/referral/index",
   },
   {
@@ -92,7 +92,7 @@ const apps: AppItem[] = [
     description: "AI Talent Sourcing",
     hoverDescription: "Agentic AI Talent Sourcing Platform",
     icon: "/icons/code_gen_icon.svg",
-    bg: "linear-gradient(135deg, #6cc2ff, #3a88ff)",
+    bg: "linear-gradient(135deg, #3a88ff, #2875ff)",
     url: "http://talentalign.ai/",
   },
   {
@@ -100,7 +100,7 @@ const apps: AppItem[] = [
     description: "AI Delivery Metrics",
     hoverDescription: "Agentic AI Delivery Metrics Platform",
     icon: "/icons/code_gen_icon.svg",
-    bg: "linear-gradient(135deg, #6cc2ff, #3a88ff)",
+    bg: "linear-gradient(135deg, #3a88ff, #2875ff)",
     url: "http://13.127.101.147:8010/",
   },
 ];
@@ -381,7 +381,7 @@ export default function CenterContent({ activeView }: CenterContentProps) {
           background: linear-gradient(
             120deg,
             var(--accent-light),
-            rgba(124, 58, 237, 0.1)
+            rgba(23, 102, 255,0.1)
           );
           padding: 1px 6px;
           border-radius: 4px;
@@ -457,7 +457,7 @@ export default function CenterContent({ activeView }: CenterContentProps) {
           width: 8px;
           height: 8px;
           border-radius: 50%;
-          background: rgba(28, 108, 255, 0.18);
+          background: rgba(23, 102, 255,0.18);
           border: none;
           cursor: pointer;
           transition: all 0.3s ease;
@@ -510,7 +510,7 @@ export default function CenterContent({ activeView }: CenterContentProps) {
         .orb-a {
           width: 220px;
           height: 220px;
-          background: radial-gradient(circle, #6cc2ff, transparent 70%);
+          background: radial-gradient(circle, #7fb3ff, transparent 70%);
           top: -60px;
           right: -40px;
           animation: orbDrift 20s ease-in-out infinite;
@@ -518,7 +518,7 @@ export default function CenterContent({ activeView }: CenterContentProps) {
         .orb-b {
           width: 160px;
           height: 160px;
-          background: radial-gradient(circle, #6cc2ff, transparent 70%);
+          background: radial-gradient(circle, #7fb3ff, transparent 70%);
           bottom: -40px;
           left: 20%;
           animation: orbDrift 26s ease-in-out infinite reverse;
@@ -694,7 +694,7 @@ export default function CenterContent({ activeView }: CenterContentProps) {
           left: 12px;
           right: 12px;
           padding: 7px 10px;
-          background: #1e1b4b;
+          background: #0d1937;
           color: #ffffff;
           font-size: 11px;
           border-radius: 8px;

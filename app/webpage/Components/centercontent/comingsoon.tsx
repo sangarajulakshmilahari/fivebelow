@@ -14,19 +14,19 @@ import {
 const pageConfig: Record<string, any> = {
   Events: {
     icon: faCalendar,
-    accent: "linear-gradient(135deg, #3a88ff, #1c6cff)",
+    accent: "linear-gradient(135deg, #2875ff, #1766ff)",
     description:
       "Company events, team activities, and important dates will appear here.",
   },
   "Learning & Dev": {
     icon: faGraduationCap,
-    accent: "linear-gradient(135deg, #3a88ff, #1c6cff)",
+    accent: "linear-gradient(135deg, #2875ff, #1766ff)",
     description:
       "Courses, certifications, and learning resources are on their way.",
   },
   "Featured Articles": {
     icon: faNewspaper,
-    accent: "linear-gradient(135deg, #3a88ff, #6cc2ff)",
+    accent: "linear-gradient(135deg, #2875ff, #3a88ff)",
     description:
       "Curated articles, company news, and insights will be published here.",
   },
@@ -35,7 +35,7 @@ const pageConfig: Record<string, any> = {
 export default function ComingSoon({ page }: ComingSoonProps) {
   const cfg = pageConfig[page] ?? {
     icon: "🚀",
-    accent: "linear-gradient(135deg, #1c6cff, #3a88ff)",
+    accent: "linear-gradient(135deg, #1766ff, #3a88ff)",
     description:
       "This section is under development and will be available soon.",
   };
@@ -146,7 +146,7 @@ export default function ComingSoon({ page }: ComingSoonProps) {
           display: flex;
           align-items: center;
           justify-content: center;
-          box-shadow: 0 8px 28px rgba(28, 108, 255, 0.25);
+          box-shadow: 0 8px 28px rgba(23, 102, 255, 0.25);
           animation: iconBob 4s ease-in-out infinite;
         }
         @keyframes iconBob {
@@ -172,14 +172,14 @@ export default function ComingSoon({ page }: ComingSoonProps) {
         }
         .cs-ring-1 {
           inset: -10px;
-          border-top-color: rgba(124, 58, 237, 0.35);
-          border-right-color: rgba(99, 102, 241, 0.15);
+          border-top-color: rgba(23, 102, 255,0.35);
+          border-right-color: rgba(58, 136, 255,0.15);
           animation-duration: 6s;
         }
         .cs-ring-2 {
           inset: -20px;
-          border-bottom-color: rgba(168, 85, 247, 0.2);
-          border-left-color: rgba(124, 58, 237, 0.1);
+          border-bottom-color: rgba(23, 102, 255,0.2);
+          border-left-color: rgba(23, 102, 255,0.1);
           animation-duration: 10s;
           animation-direction: reverse;
         }
@@ -193,7 +193,7 @@ export default function ComingSoon({ page }: ComingSoonProps) {
         .cs-badge {
           display: inline-block;
           background: var(--accent-light);
-          border: 1px solid rgba(124, 58, 237, 0.2);
+          border: 1px solid rgba(23, 102, 255,0.2);
           color: var(--accent);
           font-size: 12px;
           font-weight: 700;

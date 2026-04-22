@@ -25,7 +25,7 @@ export default function RightPanel() {
 
   const [currentIndex, setCurrentIndex] = useState(0);
 
-  const confettiColors = ["#1c6cff","#3a88ff","#6cc2ff","#f472b6","#fbbf24","#34d399","#f87171","#3a88ff"];
+  const confettiColors = ["#1766ff","#2875ff","#3a88ff","#ff3b3b","#ffc107","#34d399","#ff6b6b","#2875ff"];
   const shapes = ["circle","square","ribbon"];
 
   function spawnConfetti() {
@@ -63,11 +63,11 @@ export default function RightPanel() {
   }, [selectedPerson]);
 
   const avatarColors = [
-    "linear-gradient(135deg, #1c6cff, #3a88ff)",
-    "linear-gradient(135deg, #6366f1, #818cf8)",
-    "linear-gradient(135deg, #3a88ff, #6cc2ff)",
-    "linear-gradient(135deg, #3a88ff, #ec4899)",
-    "linear-gradient(135deg, #1c6cff, #1c6cff)",
+    "linear-gradient(135deg, #1766ff, #2875ff)",
+    "linear-gradient(135deg, #1766ff, #3a88ff)",
+    "linear-gradient(135deg, #2875ff, #3a88ff)",
+    "linear-gradient(135deg, #2875ff, #ff3b3b)",
+    "linear-gradient(135deg, #1766ff, #1766ff)",
   ];
 
   // Check if a birthday is today
@@ -129,7 +129,7 @@ export default function RightPanel() {
                 </div>
                 {isToday
                   ? <span className="today-badge"><PartyPopper size={13} className="today-icon" /> Today!</span>
-                  : <button className="wish-btn"><Gift size={16} color="#1c6cff" /></button>
+                  : <button className="wish-btn"><Gift size={16} color="#1766ff" /></button>
                 }
               </div>
             );
@@ -164,7 +164,7 @@ export default function RightPanel() {
             <div className="modal-icon-wrap">
               <div className="modal-icon-ring" />
               <span className="modal-icon">
-                <Cake size={40} color="#1c6cff" strokeWidth={1.8} />
+                <Cake size={40} color="#1766ff" strokeWidth={1.8} />
               </span>
             </div>
             <h4>Send Birthday Wishes?</h4>
@@ -226,8 +226,8 @@ export default function RightPanel() {
 
         .card-decor { position: absolute; inset: 0; pointer-events: none; overflow: hidden; border-radius: inherit; }
         .cd-orb { position: absolute; border-radius: 50%; filter: blur(50px); opacity: 0.4; }
-        .cd-orb-1 { width: 120px; height: 120px; background: radial-gradient(circle, #9dc8ff, transparent 70%); top: -30px; right: -20px; animation: orbFloat 16s ease-in-out infinite; }
-        .cd-orb-2 { width: 100px; height: 100px; background: radial-gradient(circle, #9ab7ff, transparent 70%); bottom: -20px; left: -10px; animation: orbFloat 22s ease-in-out infinite reverse; }
+        .cd-orb-1 { width: 120px; height: 120px; background: radial-gradient(circle, #7fb3ff, transparent 70%); top: -30px; right: -20px; animation: orbFloat 16s ease-in-out infinite; }
+        .cd-orb-2 { width: 100px; height: 100px; background: radial-gradient(circle, #7fb3ff, transparent 70%); bottom: -20px; left: -10px; animation: orbFloat 22s ease-in-out infinite reverse; }
         @keyframes orbFloat { 0%,100% { transform: translate(0,0); } 50% { transform: translate(8px,6px); } }
 
         .card-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px; position: relative; z-index: 1; }
@@ -236,12 +236,12 @@ export default function RightPanel() {
 
         /* header icons */
         .card-header h3 :global(.cake-icon) {
-          color: #1c6cff;
+          color: #1766ff;
           flex-shrink: 0;
         }
 
         /* carousel */
-        .carousel { position: relative; height: 190px; border-radius: var(--radius-md); overflow: hidden; background: #f1f5f9; z-index: 1; }
+        .carousel { position: relative; height: 190px; border-radius: var(--radius-md); overflow: hidden; background: #f5f7fb; z-index: 1; }
         .carousel-fade { position: absolute; inset: 0; background: linear-gradient(to bottom, transparent 55%, rgba(0,0,0,0.4) 100%); z-index: 1; pointer-events: none; }
         .cbtn { position: absolute; top: 50%; transform: translateY(-50%); width: 30px; height: 30px; border-radius: 10px; background: var(--bg-card-solid); backdrop-filter: blur(8px); border: none; font-size: 16px; cursor: pointer; z-index: 2; color: var(--text-primary); display: flex; align-items: center; justify-content: center; opacity: 0; transition: all 0.2s ease; box-shadow: var(--shadow-sm); }
         .carousel:hover .cbtn { opacity: 1; }
@@ -256,8 +256,8 @@ export default function RightPanel() {
         .bday-list { display: flex; flex-direction: column; gap: 10px; position: relative; z-index: 1; }
         .bday-row { display: flex; align-items: center; gap: 12px; padding: 6px 12px; border-radius: var(--radius-sm); background: var(--bg-soft); border: 1px solid transparent; cursor: pointer; transition: all 0.25s ease; }
         .bday-row:hover { background: var(--accent-light); border-color: var(--border-accent); transform: translateX(4px); }
-        .bday-row.today { background: linear-gradient(135deg, rgba(28, 108, 255,0.08), rgba(58, 136, 255,0.06)); border-color: rgba(28, 108, 255,0.2); animation: todayPulse 2s ease-in-out infinite; }
-        @keyframes todayPulse { 0%,100% { box-shadow: 0 0 0 0 rgba(28, 108, 255,0.15); } 50% { box-shadow: 0 0 0 6px rgba(28, 108, 255,0); } }
+        .bday-row.today { background: linear-gradient(135deg, rgba(23, 102, 255,0.08), rgba(58, 136, 255,0.06)); border-color: rgba(23, 102, 255,0.2); animation: todayPulse 2s ease-in-out infinite; }
+        @keyframes todayPulse { 0%,100% { box-shadow: 0 0 0 0 rgba(23, 102, 255,0.15); } 50% { box-shadow: 0 0 0 6px rgba(23, 102, 255,0); } }
         .bday-row:hover .wish-btn { opacity: 1; transform: scale(1); }
 
         .avatar { width: 38px; height: 38px; border-radius: 12px; display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 600; color: white; flex-shrink: 0; }
@@ -265,9 +265,9 @@ export default function RightPanel() {
         .bday-name { font-size: 13px; font-weight: 600; color: var(--text-primary); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
         .bday-date { font-size: 12px; color: var(--text-muted); }
         .wish-btn { width: 34px; height: 32px; border-radius: 10px; border: none; background: var(--bg-card-solid); font-size: 16px; cursor: pointer; opacity: 0; transform: scale(0.8); transition: all 0.2s ease; box-shadow: var(--shadow-sm); display: flex; align-items: center; justify-content: center; }
-        .wish-btn:hover { background: rgba(28, 108, 255,0.08); }
+        .wish-btn:hover { background: rgba(23, 102, 255,0.08); }
         .today-badge { font-size: 11px; font-weight: 700; color: var(--accent); background: var(--accent-light); padding: 3px 8px; border-radius: 999px; white-space: nowrap; flex-shrink: 0; display: inline-flex; align-items: center; gap: 3px; }
-        .today-badge :global(.today-icon) { color: #1c6cff; }
+        .today-badge :global(.today-icon) { color: #1766ff; }
 
         /* ======= CONFETTI ======= */
         .confetti-stage { position: fixed; inset: 0; pointer-events: none; z-index: 10000; overflow: hidden; }
@@ -300,11 +300,11 @@ export default function RightPanel() {
           width: 360px;
           max-width: calc(100vw - 32px);
           text-align: center;
-          box-shadow: 0 20px 60px rgba(28, 108, 255,0.25), var(--shadow-lg);
+          box-shadow: 0 20px 60px rgba(23, 102, 255,0.25), var(--shadow-lg);
           animation: modalUp 0.35s cubic-bezier(0.34,1.56,0.64,1);
           position: relative;
           overflow: hidden;
-          border: 1px solid rgba(28, 108, 255,0.15);
+          border: 1px solid rgba(23, 102, 255,0.15);
         }
         @keyframes modalUp { from { opacity: 0; transform: translateY(30px) scale(0.9); } to { opacity: 1; transform: translateY(0) scale(1); } }
 
@@ -327,7 +327,7 @@ export default function RightPanel() {
         .ribbon::before {
           top: 0; left: 0;
           border-width: 40px;
-          border-color: rgba(28, 108, 255,0.12) transparent transparent rgba(28, 108, 255,0.12);
+          border-color: rgba(23, 102, 255,0.12) transparent transparent rgba(23, 102, 255,0.12);
         }
         .ribbon::after {
           top: 2px; left: 2px;
@@ -357,8 +357,8 @@ export default function RightPanel() {
           inset: -8px;
           border-radius: 50%;
           border: 2px solid transparent;
-          border-top-color: rgba(168,85,247,0.5);
-          border-right-color: rgba(124,58,237,0.3);
+          border-top-color: rgba(23, 102, 255, 0.5);
+          border-right-color: rgba(23, 102, 255, 0.3);
           animation: iconSpin 3s linear infinite;
         }
         @keyframes iconSpin { to { transform: rotate(360deg); } }
@@ -378,7 +378,7 @@ export default function RightPanel() {
         .btn-send {
           flex: 1; background: var(--gradient-primary); color: white; border: none;
           padding: 11px; border-radius: var(--radius-sm); cursor: pointer; font-weight: 700;
-          font-size: 13px; box-shadow: 0 4px 14px rgba(124,58,237,0.35); transition: all 0.25s ease;
+          font-size: 13px; box-shadow: 0 4px 14px rgba(23, 102, 255,0.35); transition: all 0.25s ease;
           position: relative; overflow: hidden;
           display: inline-flex; align-items: center; justify-content: center; gap: 5px;
         }
@@ -389,7 +389,7 @@ export default function RightPanel() {
           animation: btnShine 2s ease-in-out infinite;
         }
         @keyframes btnShine { 0%,60% { left: -100%; } 100% { left: 150%; } }
-        .btn-send:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(124,58,237,0.45); }
+        .btn-send:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(23, 102, 255,0.45); }
 
         /* ===== MOBILE ===== */
         @media (max-width: 768px) {

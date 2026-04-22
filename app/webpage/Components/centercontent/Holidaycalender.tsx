@@ -96,30 +96,30 @@ function HolCard({ h, status }: { h: Holiday; status: HolidayStatus }) {
 
         /* ── NEXT: glowing purple ── */
         .status-next {
-          background: linear-gradient(135deg, rgba(28, 108, 255,0.06) 0%, rgba(58, 136, 255,0.04) 100%);
-          border: 1px solid rgba(28, 108, 255,0.3);
-          box-shadow: 0 0 0 2px rgba(28, 108, 255,0.08), 0 4px 16px rgba(28, 108, 255,0.12);
+          background: linear-gradient(135deg, rgba(23, 102, 255,0.06) 0%, rgba(58, 136, 255,0.04) 100%);
+          border: 1px solid rgba(23, 102, 255,0.3);
+          box-shadow: 0 0 0 2px rgba(23, 102, 255,0.08), 0 4px 16px rgba(23, 102, 255,0.12);
           animation: nextGlow 2.5s ease-in-out infinite;
         }
         @keyframes nextGlow {
-          0%,100% { box-shadow: 0 0 0 2px rgba(28, 108, 255,0.08), 0 4px 16px rgba(28, 108, 255,0.12); }
-          50%      { box-shadow: 0 0 0 3px rgba(28, 108, 255,0.18), 0 6px 24px rgba(28, 108, 255,0.2); }
+          0%,100% { box-shadow: 0 0 0 2px rgba(23, 102, 255,0.08), 0 4px 16px rgba(23, 102, 255,0.12); }
+          50%      { box-shadow: 0 0 0 3px rgba(23, 102, 255,0.18), 0 6px 24px rgba(23, 102, 255,0.2); }
         }
         .status-next.hov {
           transform: translateY(-3px);
-          box-shadow: 0 8px 28px rgba(28, 108, 255,0.2);
+          box-shadow: 0 8px 28px rgba(23, 102, 255,0.2);
         }
 
         /* ── UPCOMING: standard clean card ── */
         .status-upcoming {
           background: var(--bg-card-solid);
-          border: 1px solid rgba(139,92,246,0.12);
-          box-shadow: 0 1px 4px rgba(139,92,246,0.07);
+          border: 1px solid rgba(23, 102, 255,0.12);
+          box-shadow: 0 1px 4px rgba(23, 102, 255,0.07);
         }
         .status-upcoming.hov {
-          border-color: rgba(28, 108, 255,0.25);
+          border-color: rgba(23, 102, 255,0.25);
           background: var(--bg-soft);
-          box-shadow: 0 6px 24px rgba(28, 108, 255,0.1);
+          box-shadow: 0 6px 24px rgba(23, 102, 255,0.1);
           transform: translateY(-2px);
         }
 
@@ -141,7 +141,7 @@ function HolCard({ h, status }: { h: Holiday; status: HolidayStatus }) {
           background: linear-gradient(160deg, var(--accent-light), rgba(58, 136, 255,0.15));
         }
         .date-stripe.hov {
-          background: linear-gradient(160deg, #1c6cff, #3a88ff) !important;
+          background: linear-gradient(160deg, #1766ff, #3a88ff) !important;
         }
         .date-stripe.hov .day-num,
         .date-stripe.hov .month-label { color: #fff !important; opacity: 1 !important; }
@@ -171,7 +171,7 @@ function HolCard({ h, status }: { h: Holiday; status: HolidayStatus }) {
         .dot-badge { display: inline-block; width: 6px; height: 6px; border-radius: 50%; flex-shrink: 0; }
         .dot-past     { background: #d1d5db; }
         .dot-next,
-        .dot-upcoming { background: linear-gradient(135deg, #1c6cff, #3a88ff); }
+        .dot-upcoming { background: linear-gradient(135deg, #1766ff, #3a88ff); }
 
         .hol-day { font-size: 12px; color: var(--text-muted); }
 
@@ -183,7 +183,7 @@ function HolCard({ h, status }: { h: Holiday; status: HolidayStatus }) {
           background: var(--gradient-primary);
           padding: 4px 11px; border-radius: 8px;
           margin-right: 16px; flex-shrink: 0;
-          box-shadow: 0 2px 8px rgba(28, 108, 255,0.3);
+          box-shadow: 0 2px 8px rgba(23, 102, 255,0.3);
           animation: badgePop 2.5s ease-in-out infinite;
         }
         @keyframes badgePop {
@@ -272,14 +272,14 @@ export default function HolidayCalendar() {
           padding: 3px 10px; border-radius: 999px;
         }
         .stat-past     { color: #9ca3af; background: rgba(156,163,175,0.12); border: 1px solid rgba(156,163,175,0.2); }
-        .stat-upcoming { color: var(--accent); background: var(--accent-light); border: 1px solid rgba(28, 108, 255,0.15); }
+        .stat-upcoming { color: var(--accent); background: var(--accent-light); border: 1px solid rgba(23, 102, 255,0.15); }
         .stat-sep      { color: var(--text-muted); font-size: 14px; }
 
         .hol-icon {
           width: 52px; height: 52px; border-radius: 14px;
           background: var(--gradient-primary);
           display: flex; align-items: center; justify-content: center;
-          box-shadow: 0 4px 14px rgba(28, 108, 255,0.3);
+          box-shadow: 0 4px 14px rgba(23, 102, 255,0.3);
         }
         .hol-grid {
           display: grid;

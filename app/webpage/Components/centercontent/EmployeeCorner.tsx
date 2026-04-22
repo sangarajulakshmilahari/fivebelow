@@ -45,8 +45,8 @@ type CategoryConfig = { label: string; color: string; bg: string };
 /* ─────────────────────── DATA ─────────────────────── */
 
 const CATEGORIES: Record<string, CategoryConfig> = {
-  all: { label: "All Posts", color: "#1c6cff", bg: "rgba(28, 108, 255,0.1)" },
-  update: { label: "Update", color: "#1c6cff", bg: "rgba(28, 108, 255,0.1)" },
+  all: { label: "All Posts", color: "#1766ff", bg: "rgba(23, 102, 255,0.1)" },
+  update: { label: "Update", color: "#1766ff", bg: "rgba(23, 102, 255,0.1)" },
   blog: { label: "Blog", color: "#3a88ff", bg: "rgba(14,165,233,0.1)" },
   tech: { label: "Tech", color: "#10b981", bg: "rgba(16,185,129,0.1)" },
   photography: {
@@ -114,8 +114,8 @@ const BookmarkIcon = ({ filled }: { filled: boolean }) => (
     width="16"
     height="16"
     viewBox="0 0 24 24"
-    fill={filled ? "#1c6cff" : "none"}
-    stroke={filled ? "#1c6cff" : "currentColor"}
+    fill={filled ? "#1766ff" : "none"}
+    stroke={filled ? "#1766ff" : "currentColor"}
     strokeWidth="2"
     strokeLinecap="round"
     strokeLinejoin="round"
@@ -327,7 +327,7 @@ export default function EmployeeCorner() {
         id: c.id,
         name: c.name,
         initials: getInitials(c.name),
-        gradient: "linear-gradient(135deg,#1c6cff,#3a88ff)",
+        gradient: "linear-gradient(135deg,#1766ff,#3a88ff)",
         text: c.text,
         time: c.time,
         likes: c.likes || 0,
@@ -339,7 +339,7 @@ export default function EmployeeCorner() {
       id: p.id,
       authorName: p.username,
       initials: getInitials(p.username),
-      gradient: "linear-gradient(135deg,#1c6cff,#3a88ff)",
+      gradient: "linear-gradient(135deg,#1766ff,#3a88ff)",
       role: "",
       category: p.category,
       title: p.title,
@@ -534,7 +534,7 @@ export default function EmployeeCorner() {
               <div className="reply-input-container">
                 <Avatar
                   initials={getInitials(user?.username || "U")}
-                  gradient="linear-gradient(135deg,#1c6cff,#3a88ff)"
+                  gradient="linear-gradient(135deg,#1766ff,#3a88ff)"
                   size={24}
                 />
                 <div className="reply-input-wrapper" style={{ flex: 1, display: "flex", alignItems: "center" }}>
@@ -618,7 +618,7 @@ export default function EmployeeCorner() {
             <div style={{ display: "flex", gap: 12, alignItems: "flex-start" }}>
               <Avatar
                 initials={getInitials(user?.username || "U")}
-                gradient="linear-gradient(135deg,#1c6cff,#3a88ff)"
+                gradient="linear-gradient(135deg,#1766ff,#3a88ff)"
               />
               {!composing ? (
                 <button
@@ -896,7 +896,7 @@ export default function EmployeeCorner() {
                     <div className="comment-input-wrapper">
                       <Avatar
                         initials={getInitials(user?.username || "U")}
-                        gradient="linear-gradient(135deg,#1c6cff,#3a88ff)"
+                        gradient="linear-gradient(135deg,#1766ff,#3a88ff)"
                         size={32}
                       />
                       <div className="comment-input-box">
@@ -977,7 +977,7 @@ export default function EmployeeCorner() {
 
                   <Avatar
                     initials={getInitials(user.username)}
-                    gradient="linear-gradient(135deg,#1c6cff,#3a88ff)"
+                    gradient="linear-gradient(135deg,#1766ff,#3a88ff)"
                     size={30}
                   />
 
@@ -1096,8 +1096,8 @@ export default function EmployeeCorner() {
 
         .compose-trigger:hover {
           background: #f1f5f9;
-          border-color: #c4b5fd;
-          box-shadow: 0 0 0 3px rgba(124, 58, 237, 0.06);
+          border-color: #1766ff;
+          box-shadow: 0 0 0 3px rgba(23, 102, 255,0.06);
         }
 
         .compose-title {
@@ -1172,7 +1172,7 @@ export default function EmployeeCorner() {
         }
 
         .cat-option.selected {
-          background: rgba(124, 58, 237, 0.1);
+          background: rgba(23, 102, 255,0.1);
         }
 
         .cat-dot {
@@ -1256,15 +1256,15 @@ export default function EmployeeCorner() {
         }
 
         .post-btn {
-          background: linear-gradient(135deg, #1c6cff, #3a88ff);
+          background: linear-gradient(135deg, #1766ff, #3a88ff);
           border: none;
           color: white;
-          box-shadow: 0 2px 8px rgba(28, 108, 255, 0.3);
+          box-shadow: 0 2px 8px rgba(23, 102, 255,0.3);
         }
 
         .post-btn:hover {
-          background: linear-gradient(135deg, #1c6cff, #1c6cff);
-          box-shadow: 0 4px 12px rgba(28, 108, 255, 0.4);
+          background: linear-gradient(135deg, #1766ff, #1766ff);
+          box-shadow: 0 4px 12px rgba(23, 102, 255,0.4);
           transform: translateY(-1px);
         }
 
@@ -1348,7 +1348,7 @@ export default function EmployeeCorner() {
         }
 
         .lb-row:hover {
-          background: rgba(124, 58, 237, 0.04);
+          background: rgba(23, 102, 255,0.04);
         }
 
         .rank-number {
@@ -1515,8 +1515,8 @@ export default function EmployeeCorner() {
         }
 
         .comment-action-btn:hover {
-          background: rgba(28, 108, 255, 0.07);
-          color: #1c6cff;
+          background: rgba(23, 102, 255,0.07);
+          color: #1766ff;
         }
 
         .comment-action-btn.liked {
@@ -1529,8 +1529,8 @@ export default function EmployeeCorner() {
         }
 
         .comment-action-btn.active {
-          color: #1c6cff;
-          background: rgba(28, 108, 255, 0.07);
+          color: #1766ff;
+          background: rgba(23, 102, 255,0.07);
         }
 
         .action-count {
@@ -1572,8 +1572,8 @@ export default function EmployeeCorner() {
         }
 
         .reply-input-wrapper:focus-within {
-          border-color: #a78bfa;
-          box-shadow: 0 0 0 3px rgba(124, 58, 237, 0.08);
+          border-color: #1766ff;
+          box-shadow: 0 0 0 3px rgba(23, 102, 255,0.08);
         }
 
         .reply-input {
@@ -1597,7 +1597,7 @@ export default function EmployeeCorner() {
           min-width: 26px;
           border-radius: 50%;
           border: none;
-          background: #1c6cff;
+          background: #1766ff;
           color: white;
           display: flex;
           align-items: center;
@@ -1609,7 +1609,7 @@ export default function EmployeeCorner() {
         }
 
         .reply-send-btn:hover:not(:disabled) {
-          background: #1c6cff;
+          background: #1766ff;
           transform: scale(1.08);
         }
 
@@ -1655,8 +1655,8 @@ export default function EmployeeCorner() {
 
         .comment-input-box:focus-within {
           background: white;
-          border-color: #a78bfa;
-          box-shadow: 0 0 0 3px rgba(124, 58, 237, 0.08);
+          border-color: #1766ff;
+          box-shadow: 0 0 0 3px rgba(23, 102, 255,0.08);
         }
 
         .comment-input {
@@ -1675,7 +1675,7 @@ export default function EmployeeCorner() {
         .comment-send-btn {
           background: none;
           border: none;
-          color: #1c6cff;
+          color: #1766ff;
           cursor: pointer;
           padding: 4px;
           display: flex;
@@ -1707,7 +1707,7 @@ export default function EmployeeCorner() {
           border-radius: 50%;
           background: linear-gradient(
             135deg,
-            rgba(28, 108, 255, 0.08),
+            rgba(23, 102, 255,0.08),
             rgba(58, 136, 255, 0.12)
           );
           display: flex;
@@ -1731,8 +1731,8 @@ export default function EmployeeCorner() {
 
         .bookmark-count {
           margin-left: auto;
-          background: rgba(28, 108, 255, 0.15);
-          color: #1c6cff;
+          background: rgba(23, 102, 255,0.15);
+          color: #1766ff;
           padding: 2px 8px;
           border-radius: 10px;
           font-size: 11px;
@@ -1742,10 +1742,10 @@ export default function EmployeeCorner() {
         .view-bookmarks-btn {
           width: 100%;
           padding: 10px 14px;
-          background: rgba(28, 108, 255, 0.08);
-          border: 1px solid rgba(28, 108, 255, 0.2);
+          background: rgba(23, 102, 255,0.08);
+          border: 1px solid rgba(23, 102, 255,0.2);
           border-radius: 8px;
-          color: #1c6cff;
+          color: #1766ff;
           font-size: 13px;
           font-weight: 500;
           cursor: pointer;
@@ -1753,14 +1753,14 @@ export default function EmployeeCorner() {
         }
 
         .view-bookmarks-btn:hover {
-          background: rgba(28, 108, 255, 0.12);
-          border-color: rgba(28, 108, 255, 0.3);
+          background: rgba(23, 102, 255,0.12);
+          border-color: rgba(23, 102, 255,0.3);
         }
 
         .view-bookmarks-btn.active {
-          background: #1c6cff;
+          background: #1766ff;
           color: white;
-          border-color: #1c6cff;
+          border-color: #1766ff;
         }
 
         @media (max-width: 1024px) {

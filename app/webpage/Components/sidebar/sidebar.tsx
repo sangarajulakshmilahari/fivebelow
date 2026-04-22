@@ -174,7 +174,7 @@ export default function Sidebar({
           flex-direction: column;
           padding: 18px 10px;
           transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-          border: 1px solid rgba(28, 108, 255, 0.12);
+          border: 1px solid rgba(23, 102, 255,0.12);
           box-shadow: var(--shadow-sm);
         }
         .sidebar.expanded {
@@ -206,7 +206,7 @@ export default function Sidebar({
         .sb-orb-1 {
           width: 100px;
           height: 100px;
-          background: radial-gradient(circle, #e2e8f0, transparent 70%);
+          background: radial-gradient(circle, #e8f1ff, transparent 70%);
           top: -20px;
           right: -30px;
           animation: sideOrb1 14s ease-in-out infinite;
@@ -214,7 +214,7 @@ export default function Sidebar({
         .sb-orb-2 {
           width: 80px;
           height: 80px;
-          background: radial-gradient(circle, #e2e8f0, transparent 70%);
+          background: radial-gradient(circle, #e8f1ff, transparent 70%);
           bottom: 60px;
           left: -20px;
           animation: sideOrb2 18s ease-in-out infinite;
@@ -243,9 +243,9 @@ export default function Sidebar({
           background: linear-gradient(
             180deg,
             transparent 0%,
-            rgba(28, 108, 255, 0.03) 40%,
+            rgba(23, 102, 255,0.03) 40%,
             rgba(58, 136, 255, 0.04) 50%,
-            rgba(28, 108, 255, 0.03) 60%,
+            rgba(23, 102, 255,0.03) 60%,
             transparent 100%
           );
           background-size: 100% 300%;
@@ -271,13 +271,13 @@ export default function Sidebar({
           width: 24px;
           height: 24px;
           background: var(--bg-card-solid);
-          border: 1px solid rgba(28, 108, 255, 0.15);
+          border: 1px solid rgba(23, 102, 255,0.15);
           border-radius: 50%;
           display: flex;
           align-items: center;
           justify-content: center;
           cursor: pointer;
-          box-shadow: 0 2px 8px rgba(28, 108, 255, 0.1);
+          box-shadow: 0 2px 8px rgba(23, 102, 255,0.1);
           color: var(--accent);
           transition: all 0.25s ease;
           z-index: 5;
@@ -287,7 +287,7 @@ export default function Sidebar({
           color: white;
           border-color: var(--accent);
           transform: scale(1.15);
-          box-shadow: 0 4px 14px rgba(28, 108, 255, 0.3);
+          box-shadow: 0 4px 14px rgba(23, 102, 255,0.3);
         }
 
         /* ---- Nav ---- */
@@ -331,18 +331,18 @@ export default function Sidebar({
           }
         }
         li:hover {
-          background: rgba(28, 108, 255, 0.06);
+          background: rgba(23, 102, 255,0.06);
           color: var(--text-primary);
         }
         li:hover .icon-box:not(.icon-active) {
-          background: rgba(28, 108, 255, 0.1);
+          background: rgba(23, 102, 255,0.1);
           color: var(--accent);
           transform: scale(1.05);
         }
         li.active {
           background: linear-gradient(
             135deg,
-            rgba(28, 108, 255, 0.1) 0%,
+            rgba(23, 102, 255,0.1) 0%,
             rgba(58, 136, 255, 0.08) 100%
           );
           color: var(--accent);
@@ -351,7 +351,7 @@ export default function Sidebar({
           position: absolute;
           inset: 0;
           border-radius: inherit;
-          box-shadow: inset 0 0 0 1px rgba(124, 58, 237, 0.12);
+          box-shadow: inset 0 0 0 1px rgba(23, 102, 255,0.12);
           pointer-events: none;
         }
 
@@ -372,7 +372,7 @@ export default function Sidebar({
         .icon-active {
           background: var(--gradient-primary) !important;
           color: white !important;
-          box-shadow: 0 4px 14px rgba(28, 108, 255, 0.3);
+          box-shadow: 0 4px 14px rgba(23, 102, 255,0.3);
         }
         .icon-ring {
           position: absolute;
@@ -388,12 +388,12 @@ export default function Sidebar({
           100% {
             transform: scale(1);
             opacity: 0.9;
-            box-shadow: 0 0 0 0 rgba(168, 85, 247, 0.14);
+            box-shadow: 0 0 0 0 rgba(23, 102, 255,0.14);
           }
           50% {
             transform: scale(1.04);
             opacity: 1;
-            box-shadow: 0 0 0 8px rgba(168, 85, 247, 0);
+            box-shadow: 0 0 0 8px rgba(23, 102, 255,0);
           }
         }
 
@@ -426,7 +426,7 @@ export default function Sidebar({
           position: relative;
           z-index: 1;
           padding-top: 14px;
-          border-top: 1px solid rgba(124, 58, 237, 0.08);
+          border-top: 1px solid rgba(23, 102, 255,0.08);
           margin-top: 14px;
           display: flex;
           flex-direction: column;
@@ -440,29 +440,29 @@ export default function Sidebar({
           gap: 10px;
           padding: 8px 10px;
           border-radius: 12px;
-          border: 1px solid rgba(28, 108, 255, 0.18);
-          background: rgba(28, 108, 255, 0.05);
+          border: 1px solid rgba(23, 102, 255,0.18);
+          background: rgba(23, 102, 255,0.05);
           text-decoration: none;
           cursor: pointer;
           transition: all 0.25s ease;
           color: inherit;
         }
         .linkedin-row:hover {
-          background: rgba(28, 108, 255, 0.12);
-          border-color: rgba(28, 108, 255, 0.35);
+          background: rgba(23, 102, 255,0.12);
+          border-color: rgba(23, 102, 255,0.35);
           transform: translateX(3px);
-          box-shadow: 0 4px 14px rgba(28, 108, 255, 0.15);
+          box-shadow: 0 4px 14px rgba(23, 102, 255,0.15);
         }
         .li-icon-wrap {
           width: 30px;
           height: 30px;
           border-radius: 8px;
-          background: linear-gradient(135deg, #0a66c2, #0073b1);
+          background: linear-gradient(135deg, #1766ff, #2875ff);
           display: flex;
           align-items: center;
           justify-content: center;
           flex-shrink: 0;
-          box-shadow: 0 2px 8px rgba(10, 102, 194, 0.3);
+          box-shadow: 0 2px 8px rgba(23, 102, 255, 0.3);
         }
         :global(.li-icon) {
           color: white;
@@ -503,22 +503,22 @@ export default function Sidebar({
           width: 36px;
           height: 36px;
           border-radius: 11px;
-          background: linear-gradient(135deg, #0e72d8, #0073b1);
+          background: linear-gradient(135deg, #1766ff, #2875ff);
           color: white;
           font-size: 16px;
           text-decoration: none;
           margin: 0 auto;
           transition: all 0.25s ease;
-          box-shadow: 0 2px 8px rgba(28, 108, 255, 0.3);
+          box-shadow: 0 2px 8px rgba(23, 102, 255,0.3);
         }
         .li-icon-collapsed:hover {
           transform: scale(1.1);
-          box-shadow: 0 4px 14px rgba(10, 102, 194, 0.4);
+          box-shadow: 0 4px 14px rgba(23, 102, 255, 0.4);
         }
 
         .footer-divider {
           height: 1px;
-          background: rgba(124, 58, 237, 0.08);
+          background: rgba(23, 102, 255,0.08);
         }
 
         .status-row {
@@ -534,7 +534,7 @@ export default function Sidebar({
           height: 6px;
           border-radius: 50%;
           background: var(--accent);
-          box-shadow: 0 0 8px rgba(28, 108, 255, 0.45);
+          box-shadow: 0 0 8px rgba(23, 102, 255,0.45);
           animation: pulse 2s ease-in-out infinite;
         }
         @keyframes pulse {

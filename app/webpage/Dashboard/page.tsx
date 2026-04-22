@@ -33,8 +33,8 @@ function DashboardLoader() {
           background: conic-gradient(
             from 0deg,
             transparent 0%,
-            #1c6cff 30%,
-            #6cc2ff 60%,
+            #1766ff 30%,
+            #3a88ff 60%,
             transparent 100%
           );
           padding: 4px;
@@ -47,7 +47,7 @@ function DashboardLoader() {
           width: 100%;
           height: 100%;
           border-radius: 50%;
-          background: #1a1a40;
+          background: #0b111f;
         }
         p {
           font-size: 14px;
@@ -306,11 +306,11 @@ export default function Dashboard() {
           background: transparent;
         }
         .center-column::-webkit-scrollbar-thumb {
-          background: rgba(124, 58, 237, 0.18);
+          background: rgba(23, 102, 255,0.18);
           border-radius: 10px;
         }
         .center-column::-webkit-scrollbar-thumb:hover {
-          background: rgba(124, 58, 237, 0.32);
+          background: rgba(23, 102, 255,0.32);
         }
 
         .scroll-spacer {

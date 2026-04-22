@@ -85,12 +85,11 @@ export default function Header({
             </div>
             <div className="fivebelow-logo">
               <Image
-                src="/fivebelowblue.png"
-                alt="Five Below blue logo"
-                height={36}
-                width={120}
-                priority
-              />
+  src="/fivebelowneww.png"
+  alt="Five Below blue logo"
+  height={75}
+  width={185}
+/>
             </div>
           </div>
 
@@ -215,7 +214,6 @@ export default function Header({
           }
         }
 
-        /* Slow moving shimmer sweep */
         .bg-shimmer {
           display: none;
         }
@@ -234,8 +232,7 @@ export default function Header({
         .brand-block {
           display: flex;
           align-items: center;
-          gap: 40px;
-          min-width: 0;
+          gap: 8px;
         }
 
         .logo-glow {
@@ -252,9 +249,11 @@ export default function Header({
 
         .fivebelow-logo img {
           display: block;
-          height: 40px;
-          width: auto;
-          object-fit: contain;
+  height: 55px;
+  width: auto;
+  object-fit: contain;
+  transform: none;
+  vertical-align: middle;
         }
 
         .header-search {
@@ -446,7 +445,6 @@ export default function Header({
           overflow: hidden;
         }
 
-        /* Shine sweep on logout button */
         .logout-btn::after {
           content: "";
           position: absolute;
@@ -512,23 +510,23 @@ export default function Header({
             height: 58px;
           }
 
-          /* Show hamburger */
           .hamburger-btn {
             display: flex;
           }
 
-          /* Shrink logo */
           .logo-glow :global(img) {
             height: 34px !important;
             width: 56px !important;
           }
 
-          /* Header right: tighter gap */
+          .fivebelow-logo img {
+            height: 40px !important;
+          }
+
           .header-right {
             gap: 8px;
           }
 
-          /* User pill: show name only (no greeting) */
           .user-pill {
             padding: 4px 12px 4px 4px;
             gap: 8px;
@@ -543,14 +541,12 @@ export default function Header({
             text-overflow: ellipsis;
           }
 
-          /* Smaller avatar */
           .avatar {
             width: 30px;
             height: 30px;
             font-size: 11px;
           }
 
-          /* Logout: icon only */
           .logout-btn {
             padding: 8px 12px;
             border-radius: 10px;
@@ -559,7 +555,6 @@ export default function Header({
             display: none;
           }
 
-          /* Smaller theme toggle */
           .theme-toggle {
             width: 32px;
             height: 32px;
@@ -577,5 +572,3 @@ export default function Header({
     </>
   );
 }
-
-
